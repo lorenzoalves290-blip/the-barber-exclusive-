@@ -439,6 +439,25 @@ footer{padding:55px 0}
 #menu .menu-page-controls button:disabled{opacity:.35;cursor:not-allowed}
 #menu .menu-page-indicator{color:#d9b56f;font:10px 'DM Sans';letter-spacing:.18em}
 
+
+/* Carrinho de pedidos e delivery */
+.delivery-cart-trigger{position:fixed;right:22px;bottom:86px;z-index:35;background:#d9b56f;color:#211511;border:0;padding:15px 20px;font-weight:700;box-shadow:0 8px 28px #0008;cursor:pointer;border-radius:3px}
+.delivery-cart-trigger span{background:#551a20;color:#fff;border-radius:50%;padding:3px 7px;margin-left:7px}
+.dish-add{margin-top:14px;background:#551a20;border:1px solid #d9b56f;color:#f8edda;padding:10px 13px;font-size:10px;letter-spacing:.08em;cursor:pointer}
+.dish-add:hover{background:#743039}
+.cart-overlay{display:none;position:fixed;inset:0;background:#000b;z-index:80;align-items:center;justify-content:center;padding:14px}
+.cart-overlay.open{display:flex}
+.cart-panel{width:min(520px,100%);max-height:92vh;overflow:auto;background:#1c1715;border:1px solid #d9b56f;padding:24px;color:#f8f1e8;box-shadow:0 20px 70px #000b}
+.cart-title{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.cart-title h2{font:28px 'Playfair Display';margin:0}
+.cart-close{background:transparent;color:#f8f1e8;border:1px solid #80684a;padding:8px 12px;cursor:pointer}
+.cart-items{margin:18px 0;border-top:1px solid #594335}
+.cart-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 0;border-bottom:1px solid #594335;font-size:13px}
+.cart-qty{display:flex;align-items:center;gap:9px}
+.cart-qty button{background:#551a20;color:#fff;border:1px solid #d9b56f;width:27px;height:27px;cursor:pointer}
+.cart-empty{color:#c2b5a6;font-size:13px;padding:18px 0}
+.cart-help{font-size:11px;color:#c2b5a6;line-height:1.6}
+@media(max-width:520px){.delivery-cart-trigger{right:12px;bottom:76px;padding:13px 15px}.cart-panel{padding:18px}}
 </style></head>
 <body><div class="topline"></div>
 <header><div class="wrap nav"><a class="brand" href="#inicio"><span class="brandmark">V</span><span class="brandname">VILLA<small>RESTAURANTE</small></span></a><nav class="navlinks"><a href="#experiencia">O Villa</a><a href="#menu">Experiências</a><a href="#ambiente">Ambiente</a><a href="#visite">Localização</a></nav><a class="btn" href="#reservar">Reservar mesa ↗</a></div></header>
@@ -465,7 +484,22 @@ footer{padding:55px 0}
 <section class="section" id="visite"><div class="wrap"><div class="head"><div class="eyebrow">Estamos esperando por você</div><h2>Encontre o Villa.</h2><p>Aldeota, Fortaleza — Ceará.</p></div><div class="locgrid"><div class="mapbox"><div><div class="pin">⌖</div><h3 style="font:26px 'Playfair Display'">Villa Restaurante</h3><p>Rua Maria Tomásia, 718<br>Aldeota, Fortaleza - CE<br>60150-170</p><a class="btn outline" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Villa+Restaurante+Rua+Maria+Tomasia+718+Fortaleza">Como chegar ↗</a></div></div><div class="details"><h3>Horários de funcionamento</h3><div class="hours"><span>Segunda</span><strong>11h30–16h</strong></div><div class="hours"><span>Terça</span><strong>11h30–16h · 17h30–0h</strong></div><div class="hours"><span>Quarta a sábado</span><strong>11h30–16h · 18h–0h</strong></div><div class="hours"><span>Domingo</span><strong>11h30–16h</strong></div><div class="hours"><span>Telefone</span><strong>(85) 3879-0120</strong></div><p class="note">Os horários podem sofrer alterações em feriados e datas especiais. Confirme a disponibilidade antes de visitar.</p><a class="btn" style="width:100%;margin-top:17px" href="https://wa.me/558538790120" target="_blank" rel="noopener">Falar com o Villa ↗</a></div></div><div class="contactgrid" style="margin-top:18px"><div class="contact">☎<b>(85) 3879-0120</b><span>Telefone e contato do restaurante</span></div><div class="contact">⌖<b>Aldeota</b><span>Rua Maria Tomásia, 718 · Fortaleza</span></div><div class="contact">★<b>4,8 / 5</b><span>959 avaliações no Google Maps</span></div></div></div></section>
 </main>
 <footer><div class="wrap footrow"><div><div class="brandname">VILLA<small>RESTAURANTE</small></div><p>Uma experiência que fica na memória.</p></div><div>Rua Maria Tomásia, 718 · Aldeota · Fortaleza - CE<br>(85) 3879-0120<br><span style="color:#756d61">© <span id="year"></span> Villa Restaurante</span></div></div></footer>
-<a class="floatwa" href="https://wa.me/558538790120" target="_blank" rel="noopener">WhatsApp ↗</a>
+
+<button class="delivery-cart-trigger" id="cart-open" type="button">Meu pedido <span id="cart-count">0</span></button>
+<div class="cart-overlay" id="cart-overlay" role="dialog" aria-modal="true" aria-label="Carrinho de pedidos">
+ <div class="cart-panel">
+  <div class="cart-title"><h2>Seu pedido</h2><button class="cart-close" id="cart-close" type="button">Fechar ✕</button></div>
+  <div class="cart-items" id="cart-items"><p class="cart-empty">Seu carrinho está vazio.</p></div>
+  <form id="delivery-form">
+   <label class="label" for="order-name">Seu nome *</label><input class="field" id="order-name" required maxlength="80" placeholder="Nome para o pedido">
+   <label class="label" for="order-type">Como deseja receber? *</label><select class="field" id="order-type" required><option value="Entrega">Entrega</option><option value="Retirada no restaurante">Retirada no restaurante</option></select>
+   <label class="label" for="order-address">Endereço para entrega</label><textarea class="field" id="order-address" rows="2" maxlength="300" placeholder="Rua, número, bairro e complemento"></textarea>
+   <label class="label" for="order-notes">Observações</label><textarea class="field" id="order-notes" rows="2" maxlength="300" placeholder="Ponto de referência ou observações"></textarea>
+   <p class="cart-help">Este pedido será enviado ao Villa pelo WhatsApp. A equipe confirmará disponibilidade, preços, taxa de entrega e forma de pagamento antes de finalizar.</p>
+   <button class="btn send" type="submit">Enviar pedido pelo WhatsApp ↗</button>
+  </form>
+ </div>
+</div>\n<a class="floatwa" href="https://wa.me/558538790120" target="_blank" rel="noopener">WhatsApp ↗</a>
 <script>
 const date=document.getElementById('day');const now=new Date();date.min=new Date(now.getTime()-now.getTimezoneOffset()*60000).toISOString().slice(0,10);
 document.getElementById('year').textContent=new Date().getFullYear();
@@ -495,7 +529,49 @@ if(menuPages&&menuPrev&&menuNext){
    menuIndicator.textContent='PÁGINA '+(currentPage+1)+' / '+pages.length;
  },{passive:true});
 }
-// Entrada suave das seções conforme a rolagem
+
+/* Carrinho: pedido enviado ao restaurante para confirmação pelo WhatsApp */
+(()=>{
+ const cart={};
+ const overlay=document.getElementById('cart-overlay'),itemsBox=document.getElementById('cart-items'),count=document.getElementById('cart-count');
+ const dishes=[...document.querySelectorAll('#menu .menu-page .dish')];
+ dishes.forEach((dish)=>{
+  const name=dish.querySelector('h3')?.textContent.trim()||'Item do cardápio';
+  const button=document.createElement('button');button.type='button';button.className='dish-add';button.textContent='Adicionar ao pedido +';
+  button.addEventListener('click',()=>{cart[name]=(cart[name]||0)+1;render();overlay.classList.add('open')});
+  dish.querySelector('.dishbody')?.appendChild(button);
+ });
+ function render(){
+  const entries=Object.entries(cart).filter(([,q])=>q>0);
+  count.textContent=entries.reduce((sum,[,q])=>sum+q,0);
+  itemsBox.innerHTML='';
+  if(!entries.length){itemsBox.innerHTML='<p class="cart-empty">Seu carrinho está vazio. Adicione itens do cardápio.</p>';return}
+  entries.forEach(([name,qty])=>{
+   const row=document.createElement('div');row.className='cart-row';
+   const label=document.createElement('strong');label.textContent=name;
+   const controls=document.createElement('div');controls.className='cart-qty';
+   const minus=document.createElement('button');minus.type='button';minus.textContent='−';minus.setAttribute('aria-label','Diminuir '+name);
+   const value=document.createElement('span');value.textContent=qty;
+   const plus=document.createElement('button');plus.type='button';plus.textContent='+';
+   minus.addEventListener('click',()=>{cart[name]--;if(cart[name]<=0)delete cart[name];render()});
+   plus.addEventListener('click',()=>{cart[name]++;render()});
+   controls.append(minus,value,plus);row.append(label,controls);itemsBox.append(row);
+  });
+ }
+ document.getElementById('cart-open').addEventListener('click',()=>overlay.classList.add('open'));
+ document.getElementById('cart-close').addEventListener('click',()=>overlay.classList.remove('open'));
+ overlay.addEventListener('click',e=>{if(e.target===overlay)overlay.classList.remove('open')});
+ document.getElementById('delivery-form').addEventListener('submit',e=>{
+  e.preventDefault();const entries=Object.entries(cart).filter(([,q])=>q>0);if(!entries.length){alert('Adicione pelo menos um item ao pedido.');return}
+  const name=document.getElementById('order-name').value.trim(),type=document.getElementById('order-type').value,address=document.getElementById('order-address').value.trim(),notes=document.getElementById('order-notes').value.trim();
+  if(type==='Entrega'&&!address){alert('Informe o endereço para entrega.');document.getElementById('order-address').focus();return}
+  const list=entries.map(([item,q])=>'- '+q+'x '+item).join('\n');
+  const message='Olá! Gostaria de fazer um pedido no Villa Restaurante.\n\nNome: '+name+'\nRecebimento: '+type+'\n'+(type==='Entrega'?'Endereço: '+address+'\n':'')+'\nItens:\n'+list+'\n\nObservações: '+(notes||'Nenhuma')+'\n\nPodem confirmar disponibilidade, preços, taxa de entrega e pagamento?';
+  window.open('https://wa.me/558538790120?text='+encodeURIComponent(message),'_blank','noopener');
+ });
+ render();
+})();
+\n// Entrada suave das seções conforme a rolagem
 const revealTargets=document.querySelectorAll('.head,.storyart,.storycopy,.dish,.executive,.perk,.photo,.mapbox,.details,.contact');
 revealTargets.forEach(el=>el.classList.add('reveal'));
 if('IntersectionObserver' in window){
