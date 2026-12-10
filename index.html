@@ -333,20 +333,61 @@ footer{padding:55px 0}
 @media(max-width:800px){#menu .dishgrid{gap:18px}#menu .dishvisual{height:195px}}
 @media(max-width:520px){#menu .head{padding:27px 8px}#menu .dishvisual{height:225px}#menu .dishbody{min-height:170px}#menu .dishbody h3{font-size:25px}#menu .executive:before{right:0;font-size:110px}}
 
+
+/* Cardápio físico aberto — efeito 3D */
+#menu .menu-book{position:relative;max-width:1050px;margin:0 auto 35px;padding:18px 18px 18px 25px;perspective:1600px;transform-style:preserve-3d;filter:drop-shadow(0 35px 26px #0009)}
+#menu .menu-book:before{content:"";position:absolute;z-index:-2;inset:10px 4px 3px 12px;background:#4b171d;border:1px solid #c8a66a;transform:translateZ(-24px) rotateY(-2deg);box-shadow:0 0 0 5px #281311,0 0 0 7px #c8a66a55}
+#menu .menu-book:after{content:"";position:absolute;z-index:-1;top:22px;bottom:20px;left:8px;width:22px;background:repeating-linear-gradient(90deg,#c9bda7 0 2px,#eee4d2 2px 4px);transform:rotateY(-22deg);transform-origin:right;box-shadow:-8px 5px 12px #0007}
+#menu .menu-book-pages{position:relative;padding:35px 34px 26px;background:linear-gradient(90deg,#d4c6aa 0,#f3ead9 2.5%,#fbf5e9 8%,#f7efdf 49.5%,#d8cbb4 50%,#fbf5e9 51%,#f7efdf 100%);color:#33251f;border:1px solid #d6c29a;box-shadow:inset 0 0 35px #6b4c291c,inset 0 0 0 7px #fff8;transform:rotateY(-2deg) rotateX(1deg);transform-origin:center}
+#menu .menu-book-title{text-align:center;padding:0 0 25px;margin-bottom:24px;border-bottom:1px solid #a98a55;position:relative}
+#menu .menu-book-title:after{content:"✦";position:absolute;bottom:-10px;left:calc(50% - 12px);padding:0 8px;background:#f8f0e1;color:#9b7338}
+#menu .menu-book-title span{display:block;font:10px 'DM Sans';letter-spacing:.35em;color:#79532f}
+#menu .menu-book-title strong{display:block;font:clamp(34px,5vw,52px) 'Playfair Display';font-weight:600;color:#4d2023;margin:8px 0}
+#menu .menu-book-title i{font:italic 14px 'Playfair Display';color:#8a704f}
+#menu .dishgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 34px}
+#menu .dish{display:grid;grid-template-columns:116px minmax(0,1fr);align-items:center;gap:15px;padding:18px 0;background:transparent;border:0;border-bottom:1px dotted #aa9471;box-shadow:none;transform:none!important;min-width:0}
+#menu .dish:before{display:none}
+#menu .dishvisual{height:105px;width:116px;border:3px solid #fff9;outline:1px solid #b4935c;box-shadow:0 4px 10px #39281c35;background-size:cover!important}
+#menu .dishvisual:after{display:none}
+#menu .dishbody{padding:0;min-height:0;display:block}
+#menu .dishbody h3{font:600 20px 'Playfair Display';color:#4e2424;margin:0 0 6px}
+#menu .dishbody p{font:11px/1.65 'DM Sans';color:#665748;margin:0}
+#menu .dishfoot{border:0;padding:8px 0 0;margin:0;color:#96713d;font:700 8px 'DM Sans';letter-spacing:.15em}
+#menu .menu-book-footer{padding:21px 0 0;text-align:center;color:#876a43;font:9px 'DM Sans';letter-spacing:.25em}
+#menu .menu-book-footer span{padding:0 10px;color:#a47c40}
+#menu .executive{max-width:1050px;margin:35px auto 0}
+#menu .note{max-width:850px}
+@media(max-width:760px){
+ #menu .menu-book{padding:12px 10px 13px 16px}
+ #menu .menu-book-pages{padding:27px 20px 22px}
+ #menu .dishgrid{grid-template-columns:1fr;gap:0}
+ #menu .dish{grid-template-columns:100px minmax(0,1fr);gap:13px;padding:14px 0}
+ #menu .dishvisual{width:100px;height:92px}
+ #menu .dishbody h3{font-size:19px}
+}
+@media(max-width:420px){
+ #menu .menu-book{padding:9px 7px 10px 13px}
+ #menu .menu-book-pages{padding:23px 15px 19px}
+ #menu .dish{grid-template-columns:88px minmax(0,1fr);gap:11px}
+ #menu .dishvisual{width:88px;height:84px}
+ #menu .dishbody h3{font-size:18px}
+ #menu .dishbody p{font-size:10px}
+}
+
 </style></head>
 <body><div class="topline"></div>
 <header><div class="wrap nav"><a class="brand" href="#inicio"><span class="brandmark">V</span><span class="brandname">VILLA<small>RESTAURANTE</small></span></a><nav class="navlinks"><a href="#experiencia">O Villa</a><a href="#menu">Experiências</a><a href="#ambiente">Ambiente</a><a href="#visite">Localização</a></nav><a class="btn" href="#reservar">Reservar mesa ↗</a></div></header>
 <main>
 <section class="wrap hero" id="inicio"><div><div class="eyebrow">Aldeota · Fortaleza</div><h1>VILLA<br><em>RESTAURANTE</em></h1><p>Cozinha internacional contemporânea em um ambiente sofisticado e acolhedor. Sabores especiais para transformar cada encontro à mesa em uma ocasião memorável.</p><div class="actions"><a class="btn" href="#reservar">Reserve sua mesa</a><a class="btn outline" href="#menu">Conheça o menu</a></div><div class="rating"><strong>★ 4,8</strong> 959 avaliações no Google</div></div><div class="heroart" aria-label="Ilustração artística de um prato servido"><div class="plate"><div class="food"></div></div><div class="artcaption">Boa comida. Bons momentos.</div></div></section>
 <section class="section" id="experiencia"><div class="wrap story"><div class="storyart"><span>V</span><small>COZINHA CONTEMPORÂNEA</small></div><div class="storycopy"><div class="eyebrow">Conheça o Villa</div><h2>Uma mesa. Muitas descobertas.</h2><p>O Villa Restaurante convida você a descobrir uma cozinha internacional contemporânea, com pratos preparados para surpreender pelo sabor e pela apresentação.</p><p>Com sabores harmonizados e atendimento personalizado, o ambiente é ideal para almoços especiais, encontros, celebrações e noites acompanhadas de bons vinhos e drinks.</p><div class="pillars"><div class="pillar"><b>01</b><small>Sabores harmonizados</small></div><div class="pillar"><b>02</b><small>Atendimento personalizado</small></div><div class="pillar"><b>03</b><small>Experiência contemporânea</small></div><div class="pillar"><b>04</b><small>Vinhos e drinks</small></div></div></div></div></section>
-<section class="section" id="menu"><div class="wrap"><div class="head"><div class="eyebrow">Uma seleção de sabores</div><h2>Descubra o menu.</h2><p>Uma prévia dos sabores que merecem ser descobertos. O cardápio completo, com descrições, fotos oficiais e preços, será publicado após validação da equipe do Villa.</p></div><div class="dishgrid">
+<section class="section" id="menu"><div class="wrap"><div class="head"><div class="eyebrow">Uma seleção de sabores</div><h2>Descubra o menu.</h2><p>Uma prévia dos sabores que merecem ser descobertos. O cardápio completo, com descrições, fotos oficiais e preços, será publicado após validação da equipe do Villa.</p></div><div class="menu-book"><div class="menu-book-pages"><div class="menu-book-title"><span>VILLA · RESTAURANTE</span><strong>Nosso cardápio</strong><i>Uma experiência à mesa</i></div><div class="dishgrid">
 <article class="dish"><div class="dishvisual">✧</div><div class="dishbody"><h3>Risotos</h3><p>Texturas cremosas e combinações de sabores para uma experiência especial.</p><div class="dishfoot">DESTAQUE DA CASA</div></div></article>
 <article class="dish"><div class="dishvisual">♨</div><div class="dishbody"><h3>Ossobuco</h3><p>Um clássico de preparo cuidadoso, perfeito para quem aprecia cozinha de personalidade.</p><div class="dishfoot">COZINHA CONTEMPORÂNEA</div></div></article>
 <article class="dish"><div class="dishvisual">〰</div><div class="dishbody"><h3>Polvo</h3><p>Uma opção marcante entre os sabores do menu internacional.</p><div class="dishfoot">DESTAQUE DA CASA</div></div></article>
 <article class="dish"><div class="dishvisual">❖</div><div class="dishbody"><h3>Magret</h3><p>Uma escolha sofisticada para quem busca novas experiências à mesa.</p><div class="dishfoot">COZINHA INTERNACIONAL</div></div></article>
 <article class="dish"><div class="dishvisual">✦</div><div class="dishbody"><h3>Carpaccio</h3><p>Leveza e delicadeza em uma entrada clássica.</p><div class="dishfoot">PARA COMEÇAR</div></div></article>
 <article class="dish"><div class="dishvisual">◇</div><div class="dishbody"><h3>Bolinhos com molho verde</h3><p>Uma opção saborosa para compartilhar e abrir o apetite.</p><div class="dishfoot">PARA COMPARTILHAR</div></div></article>
-</div><div style="margin-top:25px" class="executive"><div><div class="eyebrow">De segunda a sexta · almoço</div><h2>Menu executivo</h2><p>Uma pausa especial no seu dia, com menu executivo durante o almoço.<br>Consulte a equipe para conferir as opções disponíveis.</p></div><div class="price">Consulte<small>MENU DO ALMOÇO</small></div></div><p class="note">Esta é uma prévia ilustrativa, não o cardápio oficial. Os pratos, fotos e preços serão atualizados assim que o restaurante enviar e aprovar as informações.</p></div></section>
+</div><div class="menu-book-footer">FORTALEZA · CEARÁ <span>✦</span> COZINHA CONTEMPORÂNEA</div></div></div><div style="margin-top:25px" class="executive"><div><div class="eyebrow">De segunda a sexta · almoço</div><h2>Menu executivo</h2><p>Uma pausa especial no seu dia, com menu executivo durante o almoço.<br>Consulte a equipe para conferir as opções disponíveis.</p></div><div class="price">Consulte<small>MENU DO ALMOÇO</small></div></div><p class="note">Esta é uma prévia ilustrativa, não o cardápio oficial. Os pratos, fotos e preços serão atualizados assim que o restaurante enviar e aprovar as informações.</p></div></section>
 <section class="section"><div class="wrap"><div class="head"><div class="eyebrow">Mais que uma refeição</div><h2>Seu momento no Villa.</h2><p>Um espaço para celebrar, encontrar pessoas e aproveitar cada detalhe.</p></div><div class="perks"><div class="perk"><i>♫</i><h3>Música ao vivo</h3><p>Consulte a programação e os dias de apresentações especiais.</p></div><div class="perk"><i>♧</i><h3>Vinhos e drinks</h3><p>Opções para acompanhar a experiência e harmonizar com os sabores.</p></div><div class="perk"><i>♡</i><h3>Pet-friendly</h3><p>Seu companheiro também é bem-vindo. Consulte condições com a equipe.</p></div><div class="perk"><i>⌖</i><h3>Conforto e acesso</h3><p>Espaço com recursos de acessibilidade e estacionamento de rua nas proximidades.</p></div><div class="perk"><i>♧</i><h3>Para a família</h3><p>Ambiente com estrutura infantil e cadeirões para crianças.</p></div><div class="perk"><i>⌁</i><h3>Também para levar</h3><p>Consulte opções de retirada, takeout e delivery diretamente com o restaurante.</p></div></div></div></section>
 <section class="section" id="ambiente"><div class="wrap"><div class="head"><div class="eyebrow">Um convite para conhecer</div><h2>O ambiente Villa.</h2><p>Veja registros compartilhados da presença do restaurante no Google Maps.</p></div><div class="photos"><div class="photo"><a href="https://maps.app.goo.gl/F1yhNYB8b8DYhygs6?g_st=ac" target="_blank" rel="noopener">Ver foto compartilhada 01 ↗</a></div><div class="photo"><a href="https://maps.app.goo.gl/suMZ5ihGVXPXBij1A?g_st=ac" target="_blank" rel="noopener">Ver foto compartilhada 02 ↗</a></div></div><p class="note">As imagens abrem os links de referência compartilhados do Google Maps.</p></div></section>
 <section class="section" id="reservar"><div class="wrap"><div class="head"><div class="eyebrow">Faça sua reserva</div><h2>Vamos preparar sua mesa?</h2><p>Envie sua solicitação pelo WhatsApp. A reserva só fica confirmada após o retorno da equipe.</p></div><div style="max-width:650px;margin:auto;background:var(--surface);border:1px solid var(--line);padding:28px"><form id="reservation"><label class="label" for="guest">Nome *</label><input class="field" id="guest" required maxlength="80" placeholder="Seu nome"><label class="label" for="phone">Telefone *</label><input class="field" id="phone" type="tel" required maxlength="20" placeholder="Seu WhatsApp"><label class="label" for="people">Número de pessoas *</label><select class="field" id="people" required><option value="">Selecione</option><option>1 pessoa</option><option>2 pessoas</option><option>3 pessoas</option><option>4 pessoas</option><option>5 pessoas</option><option>6 pessoas</option><option>7 pessoas</option><option>8 pessoas</option><option>9 pessoas</option><option>10 pessoas</option><option>Mais de 10 pessoas</option></select><label class="label" for="day">Data desejada *</label><input class="field" id="day" type="date" required><label class="label" for="hour">Horário desejado *</label><input class="field" id="hour" type="time" required><label class="label" for="extra">Observações</label><textarea class="field" id="extra" rows="3" maxlength="400" placeholder="Ocasião especial, preferência de mesa ou outras informações"></textarea><p class="hint">Ao enviar, o WhatsApp será aberto com sua solicitação. Aguarde a confirmação do restaurante para considerar a reserva concluída.</p><button class="btn send" type="submit">Solicitar reserva pelo WhatsApp ↗</button></form></div></div></section>
