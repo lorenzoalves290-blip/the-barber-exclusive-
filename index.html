@@ -304,6 +304,35 @@ footer{padding:55px 0}
 }
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
 
+
+/* CARDÁPIO — acabamento ornamental VILLA */
+#menu{background:radial-gradient(ellipse at 50% 12%,#38201b 0%,#17100e 38%,#100d0c 78%);overflow:hidden}
+#menu .wrap{position:relative}
+#menu .head{position:relative;padding:34px 20px 30px;margin-bottom:48px;border-top:1px solid #d9b87877;border-bottom:1px solid #d9b87877}
+#menu .head:before,#menu .head:after{content:"✦";position:absolute;left:50%;transform:translateX(-50%);color:#e3c17e;background:#17100e;padding:0 16px;font-size:17px}
+#menu .head:before{top:-11px}
+#menu .head:after{bottom:-11px}
+#menu .head .eyebrow{letter-spacing:.32em}
+#menu .head h2{font-size:clamp(42px,5vw,60px);text-shadow:0 8px 30px #0008}
+#menu .head p{max-width:610px;margin:16px auto 0;font-size:13px}
+#menu .dishgrid{gap:22px}
+#menu .dish{border:1px solid #d9b87855;outline:1px solid #d9b87818;outline-offset:5px;background:linear-gradient(155deg,#2a1b17,#17110f 65%);box-shadow:0 22px 48px #0007;position:relative}
+#menu .dish:before{content:"";position:absolute;z-index:2;top:9px;left:9px;right:9px;height:calc(100% - 18px);border:1px solid #e6ca8b38;pointer-events:none}
+#menu .dishvisual{height:245px;border-bottom:2px solid #d9b878;position:relative}
+#menu .dishvisual:after{content:"VILLA";position:absolute;right:14px;bottom:12px;color:#fff;font:11px 'Playfair Display';letter-spacing:.3em;text-shadow:0 2px 8px #000}
+#menu .dishbody{padding:25px 24px 23px;min-height:190px}
+#menu .dishbody h3{font-size:27px;color:#f6e8d0}
+#menu .dishbody p{color:#cbbca9;font-size:12px;line-height:1.9}
+#menu .dishfoot{color:#e2c17d;font-size:9px;letter-spacing:.2em;border-top:1px solid #d9b87845;padding-top:15px}
+#menu .executive{position:relative;overflow:hidden;border:1px solid #e1bd75;background:linear-gradient(115deg,#682a30,#281613 76%);box-shadow:0 22px 55px #0008}
+#menu .executive:before{content:"✦";position:absolute;right:28%;top:50%;transform:translateY(-50%);font-size:150px;color:#f2d79a12;pointer-events:none}
+#menu .executive .eyebrow{color:#f0d59a}
+#menu .executive h2{font-size:clamp(32px,4vw,44px)}
+#menu .price{color:#f0d18b}
+#menu .note{max-width:760px;margin:24px auto 0;text-align:center;border:1px solid #d9b87835;padding:13px 18px;background:#1c1411;color:#c8b9a6}
+@media(max-width:800px){#menu .dishgrid{gap:18px}#menu .dishvisual{height:195px}}
+@media(max-width:520px){#menu .head{padding:27px 8px}#menu .dishvisual{height:225px}#menu .dishbody{min-height:170px}#menu .dishbody h3{font-size:25px}#menu .executive:before{right:0;font-size:110px}}
+
 </style></head>
 <body><div class="topline"></div>
 <header><div class="wrap nav"><a class="brand" href="#inicio"><span class="brandmark">V</span><span class="brandname">VILLA<small>RESTAURANTE</small></span></a><nav class="navlinks"><a href="#experiencia">O Villa</a><a href="#menu">Experiências</a><a href="#ambiente">Ambiente</a><a href="#visite">Localização</a></nav><a class="btn" href="#reservar">Reservar mesa ↗</a></div></header>
