@@ -49,11 +49,55 @@ header{background:rgba(17,17,15,.92);border-bottom-color:#d2b47a22}
 @media(max-width:800px){.hero{min-height:auto}.heroart{height:390px}.section{padding:76px 0}.storyart{min-height:330px}}
 @media(max-width:520px){.nav{height:72px}.hero h1{letter-spacing:-1.5px}.heroart{height:310px}.section{padding:66px 0}.dishvisual{height:155px}.executive{padding:29px}}
 
+
+/* Direção visual premium inspirada nas referências do Villa */
+:root{--gold:#d6ad61;--burgundy:#551a20;--bg:#100d0c;--surface:#1b1513}
+body{background:#100d0c}
+header{background:rgba(12,9,8,.88);backdrop-filter:blur(16px);border-bottom:1px solid #d6ad6138}
+.nav{height:88px}
+.brandmark{border:0;border-radius:0;font-size:34px;font-weight:600;color:#e0bd78}
+.brandname{font-size:23px;letter-spacing:5px}
+.brandname small{letter-spacing:5px}
+.navlinks{font-size:13px;gap:30px}
+.hero{width:100%;max-width:none;margin:0;min-height:690px;padding:95px max(calc((100vw - 1160px)/2),24px);display:flex;align-items:center;position:relative;isolation:isolate;gap:0}
+.hero:before{content:"";position:absolute;inset:0;z-index:-2;background:url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=2200&q=88') center 55%/cover no-repeat}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(10,7,6,.94) 0%,rgba(12,8,7,.78) 40%,rgba(12,8,7,.22) 100%),linear-gradient(0deg,rgba(10,7,6,.6),transparent 45%)}
+.hero>div:first-child{max-width:590px}
+.hero .eyebrow{color:#e0bd78}
+.hero h1{font-size:clamp(62px,8vw,104px);line-height:.98;letter-spacing:4px;color:#fff}
+.hero h1 em{font-size:.42em;letter-spacing:9px;color:#e0bd78}
+.hero p{font-size:17px;max-width:500px;color:#f0e7dc}
+.heroart{display:none}
+.hero .rating{color:#f2e8da}
+.hero .rating strong{color:#e3b75e}
+.btn{border-radius:40px;padding:15px 24px}
+.btn.outline{border-color:#d6ad61;color:#f4dfb7}
+.section{background:#100d0c}
+.storyart{background:linear-gradient(0deg,rgba(10,7,6,.45),rgba(10,7,6,.2)),url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=85') center/cover}
+.storyart span{display:none}
+.storyart small{background:#100d0ccc;padding:10px 16px;z-index:2}
+.dishvisual{background-size:cover;background-position:center;color:transparent}
+.dishvisual:after{display:none}
+.dish:nth-child(1) .dishvisual{background-image:url('https://images.unsplash.com/photo-1476124369491-e7adb7d200a9?auto=format&fit=crop&w=900&q=85')}
+.dish:nth-child(2) .dishvisual{background-image:url('https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=85')}
+.dish:nth-child(3) .dishvisual{background-image:url('https://images.unsplash.com/photo-1559737558-2f5a35f4523b?auto=format&fit=crop&w=900&q=85')}
+.dish:nth-child(4) .dishvisual{background-image:url('https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=85')}
+.dish:nth-child(5) .dishvisual{background-image:url('https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85')}
+.dish:nth-child(6) .dishvisual{background-image:url('https://images.unsplash.com/photo-1541529086526-db283c563270?auto=format&fit=crop&w=900&q=85')}
+.photo:first-child{background-image:linear-gradient(0deg,#100b0acc,transparent),url('https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1100&q=85');background-size:cover;background-position:center}
+.photo:last-child{background-image:linear-gradient(0deg,#100b0acc,transparent),url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1100&q=85');background-size:cover;background-position:center}
+.photo:before{display:none}
+.executive{background:linear-gradient(110deg,#542027,#211512 80%);border-color:#d6ad6170}
+.perk,.details,.contact{background:#1b1513;border-color:#d6ad6130}
+.floatwa{border-radius:30px}
+@media(max-width:800px){.hero{min-height:650px;padding:75px 24px}.hero:after{background:linear-gradient(90deg,rgba(10,7,6,.92),rgba(10,7,6,.55)),linear-gradient(0deg,rgba(10,7,6,.6),transparent)}}
+@media(max-width:520px){.nav{height:72px}.brandname{font-size:18px}.hero{min-height:620px;padding:70px 20px}.hero h1{font-size:64px}.hero h1 em{font-size:.38em;letter-spacing:5px}.hero p{font-size:15px}}
+
 </style></head>
 <body><div class="topline"></div>
 <header><div class="wrap nav"><a class="brand" href="#inicio"><span class="brandmark">V</span><span class="brandname">VILLA<small>RESTAURANTE</small></span></a><nav class="navlinks"><a href="#experiencia">O Villa</a><a href="#menu">Experiências</a><a href="#ambiente">Ambiente</a><a href="#visite">Localização</a></nav><a class="btn" href="#reservar">Reservar mesa ↗</a></div></header>
 <main>
-<section class="wrap hero" id="inicio"><div><div class="eyebrow">Aldeota · Fortaleza</div><h1>Uma experiência<br>que fica <em>na memória.</em></h1><p>Cozinha internacional contemporânea, sabores harmonizados e atendimento personalizado. No Villa, cada encontro à mesa ganha um toque especial.</p><div class="actions"><a class="btn" href="#reservar">Reserve sua mesa</a><a class="btn outline" href="#menu">Conheça o menu</a></div><div class="rating"><strong>★ 4,8</strong> 959 avaliações no Google</div></div><div class="heroart" aria-label="Ilustração artística de um prato servido"><div class="plate"><div class="food"></div></div><div class="artcaption">Sabor, cuidado e bons encontros.</div></div></section>
+<section class="wrap hero" id="inicio"><div><div class="eyebrow">Aldeota · Fortaleza</div><h1>VILLA<br><em>RESTAURANTE</em></h1><p>Cozinha internacional contemporânea em um ambiente sofisticado e acolhedor. Sabores especiais para transformar cada encontro à mesa em uma ocasião memorável.</p><div class="actions"><a class="btn" href="#reservar">Reserve sua mesa</a><a class="btn outline" href="#menu">Conheça o menu</a></div><div class="rating"><strong>★ 4,8</strong> 959 avaliações no Google</div></div><div class="heroart" aria-label="Ilustração artística de um prato servido"><div class="plate"><div class="food"></div></div><div class="artcaption">Boa comida. Bons momentos.</div></div></section>
 <section class="section" id="experiencia"><div class="wrap story"><div class="storyart"><span>V</span><small>COZINHA CONTEMPORÂNEA</small></div><div class="storycopy"><div class="eyebrow">Conheça o Villa</div><h2>Uma mesa. Muitas descobertas.</h2><p>O Villa Restaurante convida você a descobrir uma cozinha internacional contemporânea, com pratos preparados para surpreender pelo sabor e pela apresentação.</p><p>Com sabores harmonizados e atendimento personalizado, o ambiente é ideal para almoços especiais, encontros, celebrações e noites acompanhadas de bons vinhos e drinks.</p><div class="pillars"><div class="pillar"><b>01</b><small>Sabores harmonizados</small></div><div class="pillar"><b>02</b><small>Atendimento personalizado</small></div><div class="pillar"><b>03</b><small>Experiência contemporânea</small></div><div class="pillar"><b>04</b><small>Vinhos e drinks</small></div></div></div></div></section>
 <section class="section" id="menu"><div class="wrap"><div class="head"><div class="eyebrow">Uma seleção de sabores</div><h2>Descubra o menu.</h2><p>Uma prévia dos sabores que merecem ser descobertos. O cardápio completo, com descrições, fotos oficiais e preços, será publicado após validação da equipe do Villa.</p></div><div class="dishgrid">
 <article class="dish"><div class="dishvisual">✧</div><div class="dishbody"><h3>Risotos</h3><p>Texturas cremosas e combinações de sabores para uma experiência especial.</p><div class="dishfoot">DESTAQUE DA CASA</div></div></article>
