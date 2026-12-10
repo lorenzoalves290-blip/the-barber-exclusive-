@@ -419,7 +419,7 @@ footer{padding:55px 0}
 
 /* Navegação horizontal: arraste para a direita para virar as páginas */
 #menu .menu-book{grid-template-columns:minmax(250px,.72fr) minmax(0,1.28fr)}
-#menu .menu-book-pages{display:flex;flex-direction:row;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;overscroll-behavior-x:contain;touch-action:pan-x;scrollbar-width:thin}
+#menu .menu-book-pages{display:flex;flex-direction:row;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;overscroll-behavior-x:contain;touch-action:auto;scrollbar-width:thin}
 #menu .menu-page{flex:0 0 100%;width:100%;min-width:100%;height:100%;min-height:0;scroll-snap-align:start;scroll-snap-stop:always;overflow-y:auto}
 #menu .menu-page+.menu-page{border-top:0;border-left:1px solid #b89b6b;margin:0;padding-top:20px}
 #menu .menu-page .dishgrid{grid-template-columns:1fr}
@@ -503,3 +503,5 @@ if('IntersectionObserver' in window){
  revealTargets.forEach(el=>observer.observe(el));
 }else{revealTargets.forEach(el=>el.classList.add('visible'))}
 </script></body></html>
+/* Correção: não bloquear a rolagem vertical da página ao tocar no cardápio */
+#menu .menu-book-pages,#menu .menu-page{touch-action:auto}
