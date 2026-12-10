@@ -93,6 +93,144 @@ header{background:rgba(12,9,8,.88);backdrop-filter:blur(16px);border-bottom:1px 
 @media(max-width:800px){.hero{min-height:650px;padding:75px 24px}.hero:after{background:linear-gradient(90deg,rgba(10,7,6,.92),rgba(10,7,6,.55)),linear-gradient(0deg,rgba(10,7,6,.6),transparent)}}
 @media(max-width:520px){.nav{height:72px}.brandname{font-size:18px}.hero{min-height:620px;padding:70px 20px}.hero h1{font-size:64px}.hero h1 em{font-size:.38em;letter-spacing:5px}.hero p{font-size:15px}}
 
+
+/* VILLA — redesign premium */
+:root{--gold:#d9b56f;--wine:#64232a;--bg:#100d0c;--surface:#1c1715;--cream:#f8f1e8;--muted:#c2b5a6;--line:#594335}
+html{scroll-padding-top:105px}
+body{background:#100d0c;color:var(--cream);letter-spacing:.01em}
+.topline{height:4px;background:linear-gradient(90deg,#3b1118,#d9b56f 45%,#7b2830)}
+header{background:rgba(15,11,10,.94);border-bottom:1px solid #d9b56f35;box-shadow:0 10px 40px #0004}
+.nav{height:92px}
+.brand{gap:13px}
+.brandmark{width:48px;height:48px;background:var(--wine);border:1px solid #d9b56f;border-radius:50%;color:#f3d99e;box-shadow:0 0 0 5px #d9b56f12;font-size:28px}
+.brandname{font-size:22px;letter-spacing:5px;color:#fff}
+.brandname small{font-size:9px;letter-spacing:5px;color:#d9b56f}
+.navlinks{gap:clamp(14px,2.3vw,30px);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.navlinks a{position:relative;padding:12px 0}
+.navlinks a:after{content:"";position:absolute;left:0;bottom:4px;width:0;height:1px;background:var(--gold);transition:width .25s}
+.navlinks a:hover:after{width:100%}
+.btn{border-radius:3px;padding:16px 25px;letter-spacing:.13em;font-size:10px;box-shadow:0 8px 24px #0003}
+.btn:not(.outline){background:linear-gradient(135deg,#e7c982,#c79b4d);border-color:#e0bd78}
+.btn.outline{border-color:#d9b56f;color:#f3dfbb}
+.hero{min-height:740px;padding-top:110px;padding-bottom:110px}
+.hero:before{background-image:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=2400&q=90');background-position:center 58%;transform:scale(1.015)}
+.hero:after{background:linear-gradient(90deg,rgba(9,6,6,.94) 0%,rgba(12,8,7,.78) 42%,rgba(12,8,7,.2) 100%),linear-gradient(0deg,rgba(8,5,5,.7),transparent 50%)}
+.hero>div:first-child{max-width:640px}
+.hero .eyebrow{display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border:1px solid #d9b56f55;background:#160f0dc9;border-radius:2px;letter-spacing:.22em}
+.hero .eyebrow:before{content:"";width:20px;height:1px;background:var(--gold)}
+.hero h1{font-size:clamp(68px,8.4vw,112px);line-height:.91;letter-spacing:.025em;margin:30px 0 24px;text-shadow:0 10px 40px #0008}
+.hero h1 em{display:inline-block;margin-top:12px;font-size:.34em;letter-spacing:.28em;color:#e5c17c}
+.hero p{font-size:16px;line-height:1.95;max-width:510px;color:#f0e8df}
+.hero .actions{gap:14px;margin-top:34px}
+.hero .rating{display:flex;align-items:center;gap:10px;margin-top:36px;letter-spacing:.08em}
+.hero .rating strong{font-size:20px}
+.section{padding:112px 0;border-top:1px solid #d9b56f17;background:linear-gradient(180deg,#100d0c,#15100f)}
+.head{margin-bottom:58px}
+.head .eyebrow,.storycopy .eyebrow{letter-spacing:.25em}
+.head h2{font-size:clamp(38px,4.5vw,58px);line-height:1.08;margin:18px 0}
+.head p{font-size:14px;max-width:590px;margin:auto;line-height:1.9}
+.story{gap:clamp(35px,6vw,84px)}
+.storyart{min-height:480px;border:1px solid #d9b56f55;border-radius:3px;box-shadow:0 24px 70px #0006}
+.storyart:after{inset:16px;border-color:#e2c17a88}
+.storyart small{bottom:35px;letter-spacing:.28em;background:#100b0dcc;padding:12px 18px}
+.storycopy h2{font-size:clamp(36px,4vw,52px);line-height:1.08}
+.storycopy p{font-size:14px;line-height:2}
+.pillars{gap:10px}
+.pillar{background:#ffffff04;border-color:#d9b56f2b;border-radius:2px;padding:19px}
+.pillar b{font-size:20px;color:#dfbd7b}
+.pillar small{font-size:11px;letter-spacing:.04em}
+.dishgrid{gap:22px}
+.dish{border:1px solid #d9b56f28;border-radius:4px;background:#1a1412;overflow:hidden;box-shadow:0 14px 35px #0003}
+.dish:hover{transform:translateY(-7px);box-shadow:0 22px 45px #0007;border-color:#d9b56f88}
+.dishvisual{height:215px;position:relative;background-size:cover;background-position:center}
+.dishvisual:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#100b0b88,transparent 55%)}
+.dishbody{padding:25px}
+.dishbody h3{font-size:25px;margin-bottom:10px}
+.dishbody p{font-size:12px;line-height:1.85;min-height:42px}
+.dishfoot{font-size:9px;letter-spacing:.18em;color:#e3c17e}
+.executive{position:relative;overflow:hidden;border:1px solid #d9b56f77;border-radius:4px;background:linear-gradient(110deg,#61242b,#2b1717 75%);box-shadow:0 22px 50px #0005}
+.executive:after{content:"V";position:absolute;right:20%;top:-75px;font:260px 'Playfair Display';color:#fff1;pointer-events:none}
+.executive>div,.executive>.price{position:relative;z-index:1}
+.executive h2{font-size:40px}
+.executive p{font-size:13px;line-height:1.9}
+.price{font-size:31px}
+.perks{gap:16px}
+.perk{padding:29px;border:1px solid #d9b56f24;border-radius:3px;transition:.25s}
+.perk:hover{transform:translateY(-4px);border-color:#d9b56f77;background:#241a17}
+.perk i{display:grid;place-items:center;width:42px;height:42px;border:1px solid #d9b56f66;border-radius:50%;font-size:20px}
+.perk h3{font-size:22px}
+.perk p{font-size:12px;line-height:1.9}
+.photos{gap:20px}
+.photo{min-height:310px;border-radius:4px;border:1px solid #d9b56f55;box-shadow:0 15px 40px #0005;transition:.25s}
+.photo:hover{transform:translateY(-5px);border-color:#e6c77e}
+.photo a{padding:13px 16px;background:#120d0dcc;border:1px solid #d9b56f88;border-radius:2px;text-decoration:none;letter-spacing:.1em;text-transform:uppercase;font-size:9px}
+.locgrid{gap:22px}
+.mapbox{border-radius:4px;min-height:370px;border-color:#d9b56f55}
+.details{border-radius:4px;padding:32px;border-color:#d9b56f35}
+.details h3{font-size:29px;margin-bottom:20px}
+.hours{font-size:12px;padding:14px 0}
+.contactgrid{gap:16px}
+.contact{border:1px solid #d9b56f30;border-radius:3px;padding:25px}
+.contact b{font-size:22px}
+footer{background:#0b0908;border-top:1px solid #d9b56f3b;padding:45px 0}
+.floatwa{background:#1e8052;border:1px solid #77c59a;border-radius:4px;padding:16px 21px;box-shadow:0 10px 30px #0008;letter-spacing:.08em}
+.note{color:#b6a99a;font-size:11px}
+#reservation{max-width:650px;margin:auto;background:linear-gradient(145deg,#211815,#17110f)!important;border:1px solid #d9b56f55!important;border-radius:4px;box-shadow:0 20px 55px #0006}
+.field{border-radius:2px;background:#100d0c;border-color:#6b5140;padding:14px}
+.field:focus{border-color:#d9b56f;box-shadow:0 0 0 3px #d9b56f19}
+.send{min-height:50px}
+@media(max-width:800px){
+ .nav{height:auto;min-height:76px;flex-wrap:wrap;padding:12px 0 0;row-gap:4px}
+ .navlinks{display:flex;order:3;width:100%;overflow-x:auto;gap:22px;padding:0 0 13px;white-space:nowrap;scrollbar-width:none}
+ .navlinks::-webkit-scrollbar{display:none}
+ .nav>.btn{display:none}
+ .hero{min-height:670px;padding:82px 24px}
+ .hero:after{background:linear-gradient(90deg,rgba(9,6,6,.93),rgba(12,8,7,.58)),linear-gradient(0deg,rgba(8,5,5,.7),transparent)}
+ .storyart{min-height:370px}
+ .section{padding:82px 0}
+ .dishgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .dishvisual{height:180px}
+}
+@media(max-width:520px){
+ .wrap{width:calc(100% - 32px)}
+ .nav{min-height:70px;padding-top:10px}
+ .brandmark{width:40px;height:40px;font-size:24px}
+ .brandname{font-size:19px}
+ .navlinks{gap:19px;font-size:10px}
+ .hero{min-height:640px;padding:72px 20px}
+ .hero h1{font-size:clamp(58px,16vw,76px);letter-spacing:0}
+ .hero h1 em{font-size:.33em;letter-spacing:.18em}
+ .hero p{font-size:14px;line-height:1.85}
+ .hero .actions{display:grid;grid-template-columns:1fr}
+ .hero .actions .btn{width:100%}
+ .hero .rating{font-size:9px}
+ .section{padding:72px 0}
+ .head{margin-bottom:38px}
+ .head h2{font-size:38px}
+ .storyart{min-height:300px}
+ .storycopy h2{font-size:36px}
+ .pillars{grid-template-columns:1fr 1fr}
+ .dishgrid{grid-template-columns:1fr;gap:15px}
+ .dishvisual{height:205px}
+ .dishbody{padding:21px}
+ .dishbody p{min-height:0}
+ .executive{padding:28px 23px}
+ .executive h2{font-size:32px}
+ .executive:after{right:-25px;top:-25px;font-size:180px}
+ .perks{grid-template-columns:1fr 1fr;gap:10px}
+ .perk{padding:18px}
+ .perk h3{font-size:18px}
+ .perk p{font-size:11px}
+ .photos{grid-template-columns:1fr}
+ .photo{min-height:235px}
+ .details{padding:23px}
+ .hours{font-size:10px;gap:8px}
+ .contactgrid{grid-template-columns:1fr}
+ .footrow{display:grid;gap:18px}
+ .floatwa{right:12px;bottom:12px;padding:13px 17px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
 </style></head>
 <body><div class="topline"></div>
 <header><div class="wrap nav"><a class="brand" href="#inicio"><span class="brandmark">V</span><span class="brandname">VILLA<small>RESTAURANTE</small></span></a><nav class="navlinks"><a href="#experiencia">O Villa</a><a href="#menu">Experiências</a><a href="#ambiente">Ambiente</a><a href="#visite">Localização</a></nav><a class="btn" href="#reservar">Reservar mesa ↗</a></div></header>
@@ -106,7 +244,7 @@ header{background:rgba(12,9,8,.88);backdrop-filter:blur(16px);border-bottom:1px 
 <article class="dish"><div class="dishvisual">❖</div><div class="dishbody"><h3>Magret</h3><p>Uma escolha sofisticada para quem busca novas experiências à mesa.</p><div class="dishfoot">COZINHA INTERNACIONAL</div></div></article>
 <article class="dish"><div class="dishvisual">✦</div><div class="dishbody"><h3>Carpaccio</h3><p>Leveza e delicadeza em uma entrada clássica.</p><div class="dishfoot">PARA COMEÇAR</div></div></article>
 <article class="dish"><div class="dishvisual">◇</div><div class="dishbody"><h3>Bolinhos com molho verde</h3><p>Uma opção saborosa para compartilhar e abrir o apetite.</p><div class="dishfoot">PARA COMPARTILHAR</div></div></article>
-</div><div style="margin-top:25px" class="executive"><div><div class="eyebrow">De segunda a sexta · almoço</div><h2>Menu executivo</h2><p>Uma pausa especial no seu dia, com menu executivo durante o almoço.<br>Consulte a equipe para conferir as opções disponíveis.</p></div><div class="price">R$ 69,90<small>POR PESSOA</small></div></div><p class="note">Esta é uma prévia ilustrativa, não o cardápio oficial. Os pratos, fotos e preços serão atualizados assim que o restaurante enviar e aprovar as informações.</p></div></section>
+</div><div style="margin-top:25px" class="executive"><div><div class="eyebrow">De segunda a sexta · almoço</div><h2>Menu executivo</h2><p>Uma pausa especial no seu dia, com menu executivo durante o almoço.<br>Consulte a equipe para conferir as opções disponíveis.</p></div><div class="price">Consulte<small>MENU DO ALMOÇO</small></div></div><p class="note">Esta é uma prévia ilustrativa, não o cardápio oficial. Os pratos, fotos e preços serão atualizados assim que o restaurante enviar e aprovar as informações.</p></div></section>
 <section class="section"><div class="wrap"><div class="head"><div class="eyebrow">Mais que uma refeição</div><h2>Seu momento no Villa.</h2><p>Um espaço para celebrar, encontrar pessoas e aproveitar cada detalhe.</p></div><div class="perks"><div class="perk"><i>♫</i><h3>Música ao vivo</h3><p>Consulte a programação e os dias de apresentações especiais.</p></div><div class="perk"><i>♧</i><h3>Vinhos e drinks</h3><p>Opções para acompanhar a experiência e harmonizar com os sabores.</p></div><div class="perk"><i>♡</i><h3>Pet-friendly</h3><p>Seu companheiro também é bem-vindo. Consulte condições com a equipe.</p></div><div class="perk"><i>⌖</i><h3>Conforto e acesso</h3><p>Espaço com recursos de acessibilidade e estacionamento de rua nas proximidades.</p></div><div class="perk"><i>♧</i><h3>Para a família</h3><p>Ambiente com estrutura infantil e cadeirões para crianças.</p></div><div class="perk"><i>⌁</i><h3>Também para levar</h3><p>Consulte opções de retirada, takeout e delivery diretamente com o restaurante.</p></div></div></div></section>
 <section class="section" id="ambiente"><div class="wrap"><div class="head"><div class="eyebrow">Um convite para conhecer</div><h2>O ambiente Villa.</h2><p>Veja registros compartilhados da presença do restaurante no Google Maps.</p></div><div class="photos"><div class="photo"><a href="https://maps.app.goo.gl/F1yhNYB8b8DYhygs6?g_st=ac" target="_blank" rel="noopener">Ver foto compartilhada 01 ↗</a></div><div class="photo"><a href="https://maps.app.goo.gl/suMZ5ihGVXPXBij1A?g_st=ac" target="_blank" rel="noopener">Ver foto compartilhada 02 ↗</a></div></div><p class="note">As imagens abrem os links de referência compartilhados do Google Maps.</p></div></section>
 <section class="section" id="reservar"><div class="wrap"><div class="head"><div class="eyebrow">Faça sua reserva</div><h2>Vamos preparar sua mesa?</h2><p>Envie sua solicitação pelo WhatsApp. A reserva só fica confirmada após o retorno da equipe.</p></div><div style="max-width:650px;margin:auto;background:var(--surface);border:1px solid var(--line);padding:28px"><form id="reservation"><label class="label" for="guest">Nome *</label><input class="field" id="guest" required maxlength="80" placeholder="Seu nome"><label class="label" for="phone">Telefone *</label><input class="field" id="phone" type="tel" required maxlength="20" placeholder="Seu WhatsApp"><label class="label" for="people">Número de pessoas *</label><select class="field" id="people" required><option value="">Selecione</option><option>1 pessoa</option><option>2 pessoas</option><option>3 pessoas</option><option>4 pessoas</option><option>5 pessoas</option><option>6 pessoas</option><option>7 pessoas</option><option>8 pessoas</option><option>9 pessoas</option><option>10 pessoas</option><option>Mais de 10 pessoas</option></select><label class="label" for="day">Data desejada *</label><input class="field" id="day" type="date" required><label class="label" for="hour">Horário desejado *</label><input class="field" id="hour" type="time" required><label class="label" for="extra">Observações</label><textarea class="field" id="extra" rows="3" maxlength="400" placeholder="Ocasião especial, preferência de mesa ou outras informações"></textarea><p class="hint">Ao enviar, o WhatsApp será aberto com sua solicitação. Aguarde a confirmação do restaurante para considerar a reserva concluída.</p><button class="btn send" type="submit">Solicitar reserva pelo WhatsApp ↗</button></form></div></div></section>
